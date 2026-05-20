@@ -10,6 +10,7 @@ import logo from "../public/Gnanadeepstudio Logo.png";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gnanadeepgumpula.vercel.app"),
   title: "Gnanadeep Gumpula - Studio",
   description: "Full Stack Developer & Creative Technologist",
   generator: "Gnanadeep Gumpula",

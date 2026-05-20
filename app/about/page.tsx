@@ -4,6 +4,7 @@ import { Progress } from "@/components/ui/progress"
 import { Separator } from "@/components/ui/separator"
 import { Code, Smartphone, Database, Gamepad2, Brain, Award, Calendar, MapPin } from "lucide-react"
 import { Navigation } from "@/components/navigation"
+import { projects } from "@/lib/projects"
 
 const skills = [
   { name: "React/Next.js", level: 95, icon: Code },
@@ -16,32 +17,33 @@ const skills = [
 
 const experience = [
   {
-    title: "Senior Full Stack Developer",
-    company: "Tech Solutions Inc.",
+    title: "Full Stack Developer & Creative Technologist",
+    company: "Gnanadeep Studio",
     period: "2022 - Present",
-    description: "Leading development of scalable web applications using React, Node.js, and cloud technologies.",
+    description: "Building innovative digital solutions across web, mobile, and automation. Specializing in responsive web applications, modern architecture, and user experience design.",
   },
   {
-    title: "Frontend Developer",
-    company: "Digital Agency",
-    period: "2020 - 2022",
+    title: "Web & Mobile Application Developer",
+    company: "Multiple Projects",
+    period: "2020 - Present",
     description:
-      "Developed responsive web applications and mobile apps for various clients across different industries.",
+      "Developed 20+ projects spanning e-commerce platforms, AI/ML applications, real-time games, and business websites using modern tech stacks.",
   },
   {
-    title: "Junior Developer",
-    company: "StartUp Co.",
-    period: "2019 - 2020",
-    description: "Built and maintained web applications while learning modern development practices and technologies.",
+    title: "AI/Computer Vision Projects",
+    company: "Personal Portfolio",
+    period: "2023 - Present",
+    description: "Created AI-powered applications including drowsiness detection, flame detection, and network threat detection systems.",
   },
 ]
 
 const achievements = [
-  "Built 20+ successful projects across multiple domains",
-  "Contributed to 10+ open source projects",
-  "Mentored 15+ junior developers",
-  "Speaker at 5+ tech conferences",
-  "Certified in AWS and Google Cloud Platform",
+  "Built 20+ successful projects across multiple domains (web, mobile, games, AI/ML)",
+  "Expertise in React/Next.js, Node.js, Python, and full-stack development",
+  "Created AI-powered applications with TensorFlow and computer vision",
+  "Developed real-time multiplayer games and interactive platforms",
+  "Strong focus on responsive design and modern user experience",
+  "Experienced with cloud platforms, databases, and scalable architectures",
 ]
 
 export default function AboutPage() {
@@ -72,18 +74,24 @@ export default function AboutPage() {
               </CardHeader>
               <CardContent className="space-y-4">
                 <p className="text-muted-foreground leading-relaxed">
-                  I'm Gnanadeep Gumpula, a passionate full-stack developer with over 5 years of experience creating
+                  I'm Gnanadeep Gumpula, a passionate full-stack developer with over 2 years of experience creating
                   innovative digital solutions. My journey began with a curiosity about how websites work, which evolved
                   into a deep passion for building comprehensive digital experiences.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
                   What sets me apart is my versatility across multiple domains - from responsive web applications and
-                  mobile apps to interactive games and data science projects. I believe in the power of technology to
-                  solve real-world problems and create meaningful user experiences.
+                  mobile apps to interactive games and AI/ML projects. I specialize in creating user-centric solutions
+                  that combine modern technology with practical functionality. My expertise spans the full stack: React/Next.js,
+                  Node.js, Python, and cloud technologies.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  When I'm not coding, you'll find me exploring new technologies, contributing to open source projects,
-                  or sharing knowledge with the developer community through blogs and speaking engagements.
+                  I'm passionate about building innovative products that solve real-world problems. Whether it's developing
+                  e-commerce platforms, creating AI-powered applications, or designing engaging user experiences, I bring both
+                  technical excellence and creative problem-solving to every project.
+                </p>
+                <p className="text-muted-foreground leading-relaxed">
+                  When I'm not coding, I explore new technologies, contribute to open source projects, and share knowledge
+                  with the developer community through blogs and hands-on projects.
                 </p>
               </CardContent>
             </Card>
@@ -133,6 +141,25 @@ export default function AboutPage() {
                     <li key={index} className="flex items-start gap-3">
                       <Award className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
                       <span className="text-muted-foreground">{achievement}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Notable Projects */}
+            <Card>
+              <CardHeader>
+                <CardTitle>Notable Projects</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-2">
+                  {projects.slice(0, 6).map((p) => (
+                    <li key={p.id}>
+                      <a href={`/projects/${p.id}`} className="font-medium hover:underline">
+                        {p.title}
+                      </a>
+                      <div className="text-sm text-muted-foreground">{p.category} • {p.year}</div>
                     </li>
                   ))}
                 </ul>
