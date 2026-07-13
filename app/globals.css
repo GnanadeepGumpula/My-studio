@@ -4,48 +4,44 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 240 10% 3.9%;
+    --background: 240 10% 98%;
+    --foreground: 240 20% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 240 10% 3.9%;
+    --card-foreground: 240 20% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3.9%;
-    --primary: 262 83% 58%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 240 4.8% 95.9%;
-    --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 240 4.8% 95.9%;
-    --accent-foreground: 240 5.9% 10%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
-    --ring: 262 83% 58%;
-    --radius: 0.5rem;
+    --popover-foreground: 240 20% 10%;
+    --primary: 260 90% 65%; /* Vibrant Purple */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 10% 92%;
+    --secondary-foreground: 240 20% 10%;
+    --muted: 240 10% 92%;
+    --muted-foreground: 240 10% 40%;
+    --accent: 190 90% 50%; /* Vibrant Cyan */
+    --accent-foreground: 0 0% 100%;
+    --border: 240 10% 85%;
+    --input: 240 10% 85%;
+    --ring: 260 90% 65%;
+    --radius: 1.5rem; /* Ultra-smooth, premium curves */
   }
 
   .dark {
-    --background: 240 10% 3.9%;
-    --foreground: 210 40% 98%;
-    --card: 240 10% 3.9%;
-    --card-foreground: 210 40% 98%;
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 262 83% 58%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 262 83% 58%;
+    --background: 230 25% 4%; /* Deep Midnight Blue/Black */
+    --foreground: 0 0% 100%;
+    --card: 230 20% 7%;
+    --card-foreground: 0 0% 100%;
+    --popover: 230 20% 7%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 260 100% 70%; /* Neon Purple */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 230 20% 12%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 230 20% 12%;
+    --muted-foreground: 230 15% 65%;
+    --accent: 190 100% 55%; /* Neon Cyan */
+    --accent-foreground: 230 25% 4%;
+    --border: 230 20% 15%;
+    --input: 230 20% 15%;
+    --ring: 260 100% 70%;
   }
 }
 
@@ -55,51 +51,16 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
 }
 
-@layer utilities {
-  .line-clamp-1 {
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 1;
-  }
-
-  .line-clamp-2 {
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-  }
-
-  .line-clamp-3 {
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-  }
+/* Elegant glowing mesh background */
+.bg-mesh {
+  background-color: hsl(var(--background));
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(260, 100%, 70%, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(190, 100%, 55%, 0.15) 0px, transparent 50%);
+  background-attachment: fixed;
 }
-
-@keyframes rgb-border {
-  0% {
-    background-position: 0% 50%;
-  }
-  100% {
-    background-position: 100% 50%;
-  }
-}
-
-.animate-rgb-border {
-  background: linear-gradient(90deg, rgba(255, 0, 0, 0.8), rgba(0, 255, 0, 0.8), rgba(0, 0, 255, 0.8), rgba(255, 0, 0, 0.8));
-  background-size: 300% 300%;
-  animation: rgb-border 3s linear infinite;
-  border-radius: 12px; /* Adjust the border radius as needed */
-  padding: 4px; /* Adjust the padding to control the thickness of the border */
-  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6), 0 0 25px rgba(0, 255, 0, 0.6), 0 0 35px rgba(0, 0, 255, 0.6);
-}
-
-.via-rgb-light {
-  background: linear-gradient(to right, rgba(255, 0, 0, 0), rgba(255, 0, 0, 0.8), rgba(0, 255, 0, 0.8), rgba(0, 0, 255, 0.8), rgba(255, 0, 0, 0));
-}
-
