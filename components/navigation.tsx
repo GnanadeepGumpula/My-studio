@@ -93,11 +93,9 @@ export function Navigation() {
       <nav className="md:hidden fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-border/50">
         <div className="flex items-center justify-between px-4 py-3">
           <Link href="/" className="flex items-center space-x-2">
-            <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center">
-              <span className="text-white font-bold text-xs">GG</span>
-            </div>
             <div>
-              <h1 className="text-sm font-bold leading-none">Gnanadeep</h1>
+              <h1 className="text-sm font-bold leading-none">Gnanadeep.studio</h1>
+              <p className="text-[10px] text-muted-foreground uppercase tracking-widest">Developer</p>
             </div>
           </Link>
           <ThemeToggle />

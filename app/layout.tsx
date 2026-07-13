@@ -4,7 +4,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
-import logo from "../public/Gnanadeepstudio Logo.png";
+import logo from "@/public/placeholder.svg";
 
 
 const inter = Inter({ subsets: ["latin"] });
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "Gnanadeep Gumpula - Studio",
   description: "Full Stack Developer & Creative Technologist",
   generator: "Gnanadeep Gumpula",
-  applicationName: "Gnanadeep Gumpula Portfolio",
+  applicationName: "Gnanadeep.studio",
   keywords: [
     "Gnanadeep Gumpula",
     "Portfolio",
@@ -35,7 +35,11 @@ export const metadata: Metadata = {
     "Open Source",
     "Tech Speaker",
     "Mentorship",
-    "Tech Community"
+    "Tech Community",
+    "gnanadeep.studio",
+    "gnanadeepgumpula",
+    "gnanadeep studio",
+    "Gnanadeep Studio",
   ],
   authors: [{ name: "Gnanadeep Gumpula", url: "https://gnanadeepgumpula.vercel.app" }],
   creator: "Gnanadeep Gumpula",
